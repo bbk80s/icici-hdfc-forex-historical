@@ -1,0 +1,36 @@
+# ICICI Forex Rates - 2026-12-11 04 pm
+
+### Rate Table 1
+|  |
+| Foreign Exchange & Currency Rates |
+| Last Updated on: 10-12-2026| 09:17:18 AM |
+
+### Rate Table 2
+| Currency | Bank Buying Rate | Bank Selling Rate |
+| TT Buying rate | Bills Buying rate | Currency notes | Forex Prepaid card | TT Selling Rate | Bills Selling rate | Currency notes | Forex Prepaid card | Demand Draft |
+| United States Dollar (USD) | 90.93 | 90.93 | 90.93 | 90.93 | 93.79 | 93.79 | 93.79 | 93.79 | 94.12 |
+| Euro (EUR) | 98.5 | 98.5 | 98.5 | 98.5 | 102.78 | 102.78 | 102.78 | 102.78 | 102.78 |
+| Great Britain Pound (GBP) | 117.53 | 117.53 | 117.66 | 117.78 | 123.62 | 123.62 | 123.5 | 122.96 | 122.9 |
+| Australian Dollar (AUD) | 59.53 | 59.53 | 58.82 | 59.4 | 63.13 | 63.13 | 63.13 | 62.55 | 62.55 |
+| Canadian Dollar (CAD) | 63.06 | 63.06 | 63.06 | 63.06 | 66.32 | 66.32 | 66.32 | 66.32 | 66.36 |
+| Singapore Dollar (SGD) | 70.3 | 70.3 | 69.41 | 69.98 | 72.91 | 72.91 | 73.77 | 73.2 | 73.3 |
+| Japanese Yen (JPY) | 55.87 | 55.87 | 54.84 | 55.87 | 59.18 | 59.18 | 60.04 | 58.35 |  |
+| U.A.E Dirham (AED) | 24.54 | 24.54 | 24.54 | 24.54 | 25.82 | 25.82 | 25.82 | 25.82 |  |
+| Swiss Franc (CHF) | 106.18 | 106.18 | 106.18 | 106.18 | 110.79 | 110.79 | 110.79 | 110.79 |  |
+| Saudi Riyal (SAR) | 23.89 | 23.89 | 23.73 | 23.8 | 25.4 | 25.4 | 25.55 | 25.47 |  |
+| Qatari Riyal(QAR) | 24.6 | 24.6 | 22.36 |  | 26.34 | 26.34 | 27.34 |  |  |
+| Swedish Kronor (SEK) | 8.63 | 8.63 |  | 8.63 | 9.31 | 9.31 |  | 9.26 |  |
+| Danish Kroner(DKK) | 12.98 | 12.98 |  |  | 13.91 | 13.91 |  |  |  |
+| Norwegian Kroner(NOK) | 9.04 | 9.04 |  |  | 9.78 | 9.78 |  |  |  |
+| New Zealand Dollar(NZD) | 49.03 | 49.03 |  | 48.45 | 51.74 | 51.74 |  | 52.04 |  |
+| Hong Kong Dollar(HKD) | 11.47 | 11.47 | 11.1 | 11.43 | 12.16 | 12.16 | 12.52 | 12.19 |  |
+| Kuwaiti Dinar(KWD) | 285.29 | 285.29 | 271.85 |  | 311.02 | 311.02 | 316.7 |  |  |
+| Thai Baht(THB) | 2.64 | 2.64 | 2.55 | 2.64 | 2.82 | 2.82 | 2.91 | 2.82 |  |
+| South African Rand(ZAR) | 5.08 | 5.08 |  | 5.08 | 5.52 | 5.52 |  | 5.55 |  |
+| Omani Riyal (OMR) | 233.31 | 233.31 |  |  | 247.59 | 247.59 |  |  |  |
+| Korean Won (KRW) | 0.0669 | 0.0669 |  |  | 0.0733 | 0.0733 |  |  |  |
+| Chinese Yuan (CNH) | 13.24 | 13.24 |  |  | 14.49 | 14.49 |  |  |  |
+| Polish Zloty (PLN) | 21.77 | 21.77 |  |  | 23.4 | 23.4 |  |  |  |
+| Bahraini Dinar (BHD) | 237.4 | 237.4 |  |  | 252.96 | 252.96 |  |  |  |
+| Malaysian Ringgit (MYR) | 21.33 | 21.33 |  |  | 23.39 | 23.39 |  |  |  |
+
